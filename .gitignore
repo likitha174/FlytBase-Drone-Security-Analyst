@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated files
+frames/
+detected_frames/
+drone_security.db
+sample_drone_video.mp4
+yolov8n.pt
