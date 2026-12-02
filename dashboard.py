@@ -5,7 +5,7 @@ import pandas as pd
 
 from telemetry import get_telemetry
 from security import detect_security_event
-from database import search_by_timestamp
+from database import search_by_timestamp, create_database
 from video_summary import generate_video_summary
 
 st.set_page_config(
@@ -31,8 +31,9 @@ col4.metric("Battery", f'{telemetry["battery"]}%')
 
 st.divider()
 
-# Database records
 st.header("AI Object Detection Records")
+
+create_database()
 
 connection = sqlite3.connect("drone_security.db")
 
